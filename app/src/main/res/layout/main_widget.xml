@@ -1,0 +1,15 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.Time_until_school.AppWidget.Container"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:theme="@style/Theme.Time_until_school.AppWidgetContainer">
+
+    <TextView
+        android:id="@+id/mainDisplayText"
+        android:layout_width="wrap_content"
+        android:layout_marginTop="340dp"
+        android:textSize="20sp"
+        android:layout_marginLeft="150dp"
+        android:layout_height="wrap_content"
+        android:text="TextView" />
+</RelativeLayout>
